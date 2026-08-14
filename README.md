@@ -318,7 +318,7 @@ Nexus Pay is built around defense-in-depth principles to ensure safe autonomous 
 
 - **Lakshya Dogra** — Student
 - **Vishesh Nigam** — Student
-- **Aditya Agrawal** — Student
+- **Akkshita Isa** — Student
 
 ---
 
