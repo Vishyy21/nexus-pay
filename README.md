@@ -312,7 +312,7 @@ Nexus Pay is built around defense-in-depth principles to ensure safe autonomous 
 
 ## 👥 Team Titans
 
-**Team Titans** — built with ❤️ for the NTU InnovateX Hackathon 2026.
+**Team Titans**
 
 ### Team Members
 
