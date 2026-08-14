@@ -312,8 +312,6 @@ Nexus Pay is built around defense-in-depth principles to ensure safe autonomous 
 
 ## 👥 Team Titans
 
-**Team Titans**
-
 ### Team Members
 
 - **Lakshya Dogra** — Student
